@@ -5,7 +5,6 @@
 **HandleHunt** allows creators, developers, and founders to instantly verify if their desired handle or username is available across multiple online platforms without manual checking.
 
 - 🌐 **Live Website:** [https://janigaurav.github.io/handlehunt](https://janigaurav.github.io/handlehunt)
-- ⚡ **Backend API:** [https://handlehunt-manager.bitwisebro.workers.dev](https://handlehunt-manager.bitwisebro.workers.dev)
 
 ---
 
@@ -100,7 +99,7 @@ Visit [http://localhost:5173](http://localhost:5173) to test username lookups lo
 ### Frontend (`frontend/.env.local`)
 | Variable | Required | Description | Default |
 | :--- | :--- | :--- | :--- |
-| `VITE_API_URL` | No | Base URL of the API worker. | `https://handlehunt-manager.bitwisebro.workers.dev` |
+| `VITE_API_URL` | No | Base URL of the API worker. | `—` |
 
 ### Backend (`backend/.env` for dev / Cloudflare Secrets for prod)
 | Variable | Required | Description |
