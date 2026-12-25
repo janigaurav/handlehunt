@@ -10,7 +10,6 @@ It provides high-performance username availability checks across platforms and h
 
 - [Root Repository README](../README.md)
 - [Frontend Documentation](../frontend/README.md)
-- **Production Endpoint:** `https://handlehunt-manager.bitwisebro.workers.dev`
 
 ---
 
@@ -81,7 +80,7 @@ The worker requires credentials to authenticate with Reddit's API and configure 
 | `REDDIT_CLIENT_SECRET` | Secret | **Yes** | Client secret string of your Reddit script app. |
 | `REDDIT_USERNAME` | Secret / Var | **Yes** | Reddit account username (without `u/` prefix). |
 | `REDDIT_PASSWORD` | Secret | **Yes** | Reddit account password. |
-| `ALLOWED_ORIGIN` | Secret / Var | **Yes** | Allowed CORS origin (e.g. `https://bitwisebro.github.io` or `*`). |
+| `ALLOWED_ORIGIN` | Secret / Var | **Yes** | Allowed CORS origin (e.g. `https://janigaurav.github.io` or `*`). |
 | `GITHUB_TOKEN` | Secret | No | (Optional) GitHub Personal Access Token for authenticated REST API calls. |
 
 ---

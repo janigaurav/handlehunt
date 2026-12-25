@@ -10,7 +10,7 @@ Built with **React 18**, **TypeScript**, **Vite**, and **Tailwind CSS**.
 
 - [Root Repository README](../README.md)
 - [Backend Documentation](../backend/README.md)
-- **Live Demo:** [https://bitwisebro.github.io/handlehunt](https://bitwisebro.github.io/handlehunt)
+- **Live Demo:** [https://janigaurav.github.io/handlehunt](https://janigaurav.github.io/handlehunt)
 
 ---
 
@@ -50,7 +50,7 @@ The frontend communicates with the HandleHunt Cloudflare Worker backend.
 
 | Variable | Description | Default (Production) | Local Dev Value |
 | :--- | :--- | :--- | :--- |
-| `VITE_API_URL` | Base URL of the backend API worker | `https://handlehunt-manager.bitwisebro.workers.dev` | `http://localhost:8787` |
+| `VITE_API_URL` | Base URL of the backend API worker | — | `http://localhost:8787` |
 
 ### Setting Up Local Environment
 
@@ -89,7 +89,7 @@ Frontend deployment is **automated via GitHub Actions**:
 
 - **Workflow:** `.github/workflows/deploy.yml`
 - **Trigger:** Any push to the `main` branch touching `frontend/**` or `.github/workflows/deploy.yml`.
-- **Target:** Deployed to **GitHub Pages** at `https://bitwisebro.github.io/handlehunt`.
+- **Target:** Deployed to **GitHub Pages** at `https://janigaurav.github.io/handlehunt`.
 
 To trigger a manual deployment:
 1. Go to your GitHub repository $\rightarrow$ **Actions** tab.
