@@ -4,7 +4,7 @@
 
 **HandleHunt** allows creators, developers, and founders to instantly verify if their desired handle or username is available across multiple online platforms without manual checking.
 
-- 🌐 **Live Website:** [https://bitwisebro.github.io/handlehunt](https://bitwisebro.github.io/handlehunt)
+- 🌐 **Live Website:** [https://janigaurav.github.io/handlehunt](https://janigaurav.github.io/handlehunt)
 - ⚡ **Backend API:** [https://handlehunt-manager.bitwisebro.workers.dev](https://handlehunt-manager.bitwisebro.workers.dev)
 
 ---
@@ -56,7 +56,7 @@ To run the entire application locally with the frontend connected to your local 
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/bitwisebro/handlehunt.git
+git clone https://github.com/janigaurav/handlehunt.git
 cd handlehunt
 ```
 
@@ -109,7 +109,7 @@ Visit [http://localhost:5173](http://localhost:5173) to test username lookups lo
 | `REDDIT_CLIENT_SECRET` | **Yes** | Client secret string of your Reddit script app. |
 | `REDDIT_USERNAME` | **Yes** | Reddit username (without `u/` prefix). |
 | `REDDIT_PASSWORD` | **Yes** | Reddit account password. |
-| `ALLOWED_ORIGIN` | **Yes** | Allowed CORS origin (e.g. `https://bitwisebro.github.io` or `*`). |
+| `ALLOWED_ORIGIN` | **Yes** | Allowed CORS origin (e.g. `https://janigaurav.github.io` or `*`). |
 | `GITHUB_TOKEN` | No | *(Optional)* GitHub Personal Access Token for 5,000 req/hr API limit. |
 
 *For complete instructions on setting production secrets, refer to the [Backend README](backend/README.md).*
